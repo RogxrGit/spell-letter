@@ -1,0 +1,137 @@
+{
+  "car": [
+    "Engine",
+    "Door",
+    "Hood",
+    "Trunk",
+    "Wheel",
+    "Brake",
+    "Mirror",
+    "Seat",
+    "Tire",
+    "Horn",
+    "Fuel",
+    "Clutch"
+  ],
+
+  "animals": [
+    "Lion",
+    "Tiger",
+    "Monkey",
+    "Zebra",
+    "Bear",
+    "Wolf",
+    "Fox",
+    "Rabbit",
+    "Panda",
+    "Eagle",
+    "Shark",
+    "Snake",
+    "Turtle",
+    "Frog",
+    "Owl",
+    "Horse",
+    "Cow",
+    "Sheep"
+  ],
+
+  "fruits": [
+    "Apple",
+    "Banana",
+    "Orange",
+    "Grape",
+    "Peach",
+    "Pear",
+    "Mango",
+    "Kiwi",
+    "Lemon",
+    "Lime",
+    "Cherry",
+    "Coconut",
+    "Papaya",
+    "Plum"
+  ],
+
+  "countries": [
+    "Brazil",
+    "Canada",
+    "Mexico",
+    "France",
+    "Italy",
+    "Spain",
+    "Japan",
+    "China",
+    "India",
+    "Egypt",
+    "Turkey"
+  ],
+
+  "colors": [
+    "Red",
+    "Blue",
+    "Green",
+    "Yellow",
+    "Black",
+    "White",
+    "Purple",
+    "Pink",
+    "Orange",
+    "Brown",
+    "Gray",
+    "Beige",
+    "Cyan",
+    "Gold",
+    "Silver"
+  ],
+
+  "technology": [
+    "Mouse",
+    "Tablet",
+    "Charger",
+    "Camera",
+    "Drone",
+    "Printer",
+    "WiFi",
+    "Laptop",
+    "Server"
+  ],
+
+  "food": [
+    "Pizza",
+    "Burger",
+    "Pasta",
+    "Salad",
+    "Rice",
+    "Chicken",
+    "Beef",
+    "Fish",
+    "Soup",
+    "Taco",
+    "Fries",
+    "Steak",
+    "Bread",
+    "Cheese",
+    "Egg"
+  ],
+
+  "sports": ["Soccer", "Tennis", "Boxing", "Golf", "Rugby", "Hockey"],
+
+  "objects": [
+    "Chair",
+    "Table",
+    "Phone",
+    "Bottle",
+    "Pen",
+    "Lamp",
+    "Clock",
+    "Pillow",
+    "Wallet",
+    "Key",
+    "Glasses",
+    "Shoes",
+    "Watch",
+    "Knife",
+    "Spoon",
+    "Fork"
+  ]
+}
